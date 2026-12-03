@@ -47,7 +47,7 @@ Apple 的 `swcdn.apple.com` 直链会随新版本发布下架旧包，返回 403
 
 - Apple 官方 CDN：`swcdn.apple.com`、`updates.cdn-apple.com`
 - 第三方共享站：`shared.pika.net.cn`（OpenList）
-- 恢复版解包依赖 [UnPlugged](https://github.com/corpnewt/UnPlugged)（运行时从上游获取，不再分发）
+- 离线 PKG 方案依赖 [UnPlugged](https://github.com/corpnewt/UnPlugged)，由使用者在恢复环境里运行，本站不分发
 
 本站只做索引，不托管、不转存任何镜像文件。
 

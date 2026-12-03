@@ -31,11 +31,11 @@ features:
 | 机器有可用网卡 | 在线版（REC） | 700MB 左右，装的时候联网下载剩余内容 |
 | 机器没有可用网卡 / 想离线装 | 离线版（PKG） | 12~19GB，U 盘要 16GB 起，Tahoe 建议 32GB |
 | 想整盘还原（含已装系统） | 恢复版（R-Drive） | 8~14GB 分卷，需要装有 R-Drive Image |
-| 做虚拟机（VMware/PD） | 离线版再转 DMG/ISO | 见 [格式转换](/guide/convert) |
+| 做虚拟机（VMware/PD） | 离线版再转 DMG/ISO | 转换脚本只在 macOS/Linux 上跑，见 [格式转换](/guide/convert) |
 
 ## 版本覆盖
 
-- **10.7 ~ 10.12**：Apple 官方 dmg（`InstallMacOSX.dmg` / `InstallOS.dmg`）
+- **10.7 ~ 10.12**：Apple 官方 dmg（`InstallMacOSX.dmg` / `InstallOS.dmg`），10.9 Mavericks 官方已下架
 - **10.13 ~ 10.15**：Apple 未提供公开直链，仅恢复版可用
 - **11 ~ 26**：Apple 官方 `InstallAssistant.pkg`，同时提供恢复版
 

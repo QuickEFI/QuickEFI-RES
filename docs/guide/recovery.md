@@ -17,8 +17,9 @@ Windows 上用 7-Zip 或 WinRAR 解第一个分卷即可还原出完整镜像：
 ## 写入
 
 1. 安装 R-Drive Image（QuickEFI 调用的是它的命令行 `r-driveimagecl.exe`）。
-2. 打开 R-Drive Image 查看镜像内的分区编号，常见是 `1:1`。
-3. 用 QuickEFI 的「恢复版 → 写入介质」，或手动执行：
+2. 在 QuickEFI 里点「恢复版（N 卷）」：程序会下载全部分卷、解压出 `.rdr`，并自动切到「镜像烧录」页。
+3. 选择 U 盘，确认源分区编号（常见 `1:1`，可用 R-Drive Image 打开镜像查看），点「开始写入」。
+4. 没有安装 R-Drive 时也可以手动执行：
 
 ```bat
 "C:\Program Files\R-Drive Image\r-driveimagecl.exe" /a /o restore -s=1:1 -d=2 -a="D:\macos-rdr\xxx.rdr"

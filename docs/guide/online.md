@@ -14,10 +14,10 @@ U 盘（FAT32，单分区即可）
 
 ## 用 QuickEFI
 
-1. 镜像管理 → 镜像下载 → 展开对应主版本。
-2. 点「在线恢复」，选择目标 U 盘。
-3. 程序调用 OpenCore 自带的 `macrecovery.py` 下载 `BaseSystem.dmg` / `.chunklist`，写入分区的 `com.apple.recovery.boot`。
-4. 打开「镜像烧录」，选择同一个 U 盘，写入 EFI。
+1. 镜像管理 → 镜像下载 → 展开对应主版本 → 点「在线恢复（REC）」。
+2. 程序调用 OpenCore 自带的 `macrecovery.py` 下载 `BaseSystem.dmg` / `.chunklist`，完成后自动切到「镜像烧录」。
+3. 在「REC 恢复」里选择 U 盘的 ESP 或任意 FAT32 分区，点「写入 REC 到分区」（不格式化）。
+4. 到「引导生成」页把按本机配置生成的 EFI 写入同一块 U 盘的 ESP。
 
 ## 手动（Windows）
 

@@ -12,7 +12,7 @@
 
 ```
 U 盘
-├─ 分区 1：FAT32，约 1GB（卷标 OPENCORE）
+├─ 分区 1：FAT32，约 2GB（卷标 OPENCORE）
 │  ├─ EFI/
 │  └─ com.apple.recovery.boot/
 │     ├─ BaseSystem.dmg
@@ -35,16 +35,18 @@ U 盘
 
 ## 用 QuickEFI
 
-1. 镜像管理 → 镜像下载 → 展开主版本 → 「离线 PKG」→「制作离线安装盘」。
-2. 选择 U 盘、EFI 目录，程序会：分区 → 格式化 → 写 EFI → 下载并写入引导 Recovery → 下载 PKG 到 ExFAT 分区 → 写入 `UnPlugged.command`。
-3. 开机选择 U 盘 → OpenCore → macOS Base System → 磁盘工具抹掉目标盘（APFS / GUID）→ 终端执行：
+1. 镜像管理 → 镜像下载 → 展开主版本 → 「离线安装包（PKG）」，等待下载完成。
+2. 页面会自动切到「镜像烧录」，在「离线安装盘（PKG 原样写入）」里选择 U 盘与已有的 OpenCore `EFI` 目录，点「制作双分区安装盘」。EFI 目录用 QuickEFI 按本机配置生成的那份。
+3. 程序会依次：重建 GPT 双分区 → 写入 FAT32 的 `EFI` → 下载并写入 `com.apple.recovery.boot` → 把 PKG 复制到 ExFAT 分区。14 Sonoma 及以后会自动改用 Monterey 的 Recovery。
+4. 从 [UnPlugged](https://github.com/corpnewt/UnPlugged) 下载 `UnPlugged.command`，复制到 ExFAT 分区根目录（程序不联网拉取这份脚本）。
+5. 开机选择 U 盘 → OpenCore → macOS Base System → 磁盘工具抹掉目标盘（APFS / GUID）→ 终端执行：
 
 ```bash
 cd /Volumes/UNPLUGGED
 bash UnPlugged.command
 ```
 
-4. 选择 `Fully expand InstallAssistant.pkg`，再选目标卷，确认 `y`，等待安装器启动。
+6. 选择 `Fully expand InstallAssistant.pkg`，再选目标卷，确认 `y`，等待安装器启动。
 
 ## 手动（Windows）
 
@@ -54,7 +56,7 @@ list disk
 select disk 1
 clean
 convert gpt
-create partition primary size=1024
+create partition primary size=2048
 format fs=fat32 quick label=OPENCORE
 assign letter=E
 create partition primary
