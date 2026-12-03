@@ -2,9 +2,9 @@
 
 QuickEFI 的资源站：macOS 安装镜像索引、写盘指南与格式转换脚本。
 
-- 站点：VitePress，部署在 GitHub Pages（`base: /QuickEFI-RES/`）
+- 站点：VitePress，部署在 GitHub Pages，自定义域名 `https://efires.opkg.cn/`（`docs/public/CNAME`），`base` 为 `/`
 - 数据：`data/sources.json` 人工维护 → `scripts/gen-index.mjs` 探测大小 → `docs/public/data/releases.json`
-- 客户端：QuickEFI 应用内置同一份 JSON 作为兜底，并可从站点热更新
+- 客户端：QuickEFI 应用内置同一份 JSON 作为兜底，并默认从 `https://efires.opkg.cn/data/releases.json` 热更新
 
 ## 目录
 

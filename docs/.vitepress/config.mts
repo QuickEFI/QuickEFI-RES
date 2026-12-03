@@ -4,10 +4,11 @@ export default defineConfig({
   lang: "zh-CN",
   title: "QuickEFI 资源站",
   description: "macOS 镜像直链、OpenCore 写盘指南与格式转换脚本",
-  base: "/QuickEFI-RES/",
+  base: "/",
   cleanUrls: true,
   lastUpdated: true,
   head: [["meta", { name: "theme-color", content: "#1d4ed8" }]],
+  sitemap: { hostname: "https://efires.opkg.cn" },
   themeConfig: {
     nav: [
       { text: "首页", link: "/" },
