@@ -1,0 +1,17 @@
+{
+  "name": "quickefi-res",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "QuickEFI 资源站：macOS 镜像直链与写盘/转换脚本",
+  "scripts": {
+    "data": "node scripts/gen-index.mjs",
+    "data:refresh": "node scripts/gen-index.mjs --refresh",
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
