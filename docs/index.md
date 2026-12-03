@@ -16,6 +16,8 @@ hero:
 features:
   - title: 三类镜像
     details: 在线版用 macrecovery 联网恢复；离线版是 Apple 官方 InstallAssistant.pkg；恢复版是 R-Drive 的 .rdr 分卷，覆盖 Lion 到 Tahoe。
+  - title: 预制主题
+    details: ModernView、斯卡蒂的夜空、玩家国度 AsusROG 已整理为 OC 主题包，可直接在 QuickEFI 主题市场安装。
   - title: Windows 也能用
     details: 离线版不转换格式，直接把 PKG 放进 U 盘的数据分区，进 Recovery 后由 UnPlugged 现场解包安装。
   - title: 只做索引

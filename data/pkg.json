@@ -1,0 +1,274 @@
+{
+  "schema": 1,
+  "updated": "2026-12-03T16:59:42.123Z",
+  "catalog": [
+    {
+      "release": "lion",
+      "name": "Mac OS X Lion",
+      "major": "10.7",
+      "accent": "#b08968",
+      "versions": [
+        {
+          "id": "10.7.5",
+          "version": "10.7.5",
+          "build": "11G63",
+          "date": "",
+          "latest": true,
+          "kind": "dmg",
+          "url": "https://efires.opkg.cn/dl/pkg/lion/10.7.5",
+          "origin": "https://updates.cdn-apple.com/2021/macos/041-7683-20210614-E610947E-C7CE-46EB-8860-D26D71F0D3EA/InstallMacOSX.dmg",
+          "size": 4720237409,
+          "note": "Apple 官方 dmg，内含 InstallMacOSX.pkg"
+        }
+      ]
+    },
+    {
+      "release": "mountainlion",
+      "name": "OS X Mountain Lion",
+      "major": "10.8",
+      "accent": "#6b705c",
+      "versions": [
+        {
+          "id": "10.8.5",
+          "version": "10.8.5",
+          "build": "12F45",
+          "date": "",
+          "latest": true,
+          "kind": "dmg",
+          "url": "https://efires.opkg.cn/dl/pkg/mountainlion/10.8.5",
+          "origin": "https://updates.cdn-apple.com/2021/macos/031-0627-20210614-90D11F33-1A65-42DD-BBEA-E1D9F43A6B3F/InstallMacOSX.dmg",
+          "size": 4449317520,
+          "note": "Apple 官方 dmg"
+        }
+      ]
+    },
+    {
+      "release": "yosemite",
+      "name": "OS X Yosemite",
+      "major": "10.10",
+      "accent": "#2a9d8f",
+      "versions": [
+        {
+          "id": "10.10.5",
+          "version": "10.10.5",
+          "build": "14F27",
+          "date": "",
+          "latest": true,
+          "kind": "dmg",
+          "url": "https://efires.opkg.cn/dl/pkg/yosemite/10.10.5",
+          "origin": "https://updates.cdn-apple.com/2019/cert/061-41343-20191023-02465f92-3ab5-4c92-bfe2-b725447a070d/InstallMacOSX.dmg",
+          "size": 5718074248,
+          "note": "Apple 官方 dmg"
+        }
+      ]
+    },
+    {
+      "release": "elcapitan",
+      "name": "OS X El Capitan",
+      "major": "10.11",
+      "accent": "#5f7a8a",
+      "versions": [
+        {
+          "id": "10.11.6",
+          "version": "10.11.6",
+          "build": "15G22010",
+          "date": "",
+          "latest": true,
+          "kind": "dmg",
+          "url": "https://efires.opkg.cn/dl/pkg/elcapitan/10.11.6",
+          "origin": "https://updates.cdn-apple.com/2019/cert/061-41424-20191024-218af9ec-cf50-4516-9011-228c78eda3d2/InstallMacOSX.dmg",
+          "size": 6204629298,
+          "note": "Apple 官方 dmg"
+        }
+      ]
+    },
+    {
+      "release": "sierra",
+      "name": "macOS Sierra",
+      "major": "10.12",
+      "accent": "#4a7c9b",
+      "versions": [
+        {
+          "id": "10.12.6",
+          "version": "10.12.6",
+          "build": "16G29",
+          "date": "",
+          "latest": true,
+          "kind": "dmg",
+          "url": "https://efires.opkg.cn/dl/pkg/sierra/10.12.6",
+          "origin": "https://updates.cdn-apple.com/2019/cert/061-39476-20191023-48f365f4-0015-4c41-9f44-39d3d2aca067/InstallOS.dmg",
+          "size": 5007882126,
+          "note": "Apple 官方 dmg"
+        }
+      ]
+    },
+    {
+      "release": "bigsur",
+      "name": "macOS Big Sur",
+      "major": "11",
+      "accent": "#1d3557",
+      "versions": [
+        {
+          "id": "11.7.11",
+          "version": "11.7.11",
+          "build": "20G1443",
+          "date": "2026-02-02",
+          "latest": true,
+          "kind": "pkg",
+          "url": "https://efires.opkg.cn/dl/pkg/bigsur/11.7.11",
+          "origin": "https://swcdn.apple.com/content/downloads/10/18/047-32248-A_Y7S9K47C9M/rqg3zuwb6dkofsdilmz22awvxtq2sxwr15/InstallAssistant.pkg",
+          "size": 12413681835,
+          "note": ""
+        },
+        {
+          "id": "11.7.10",
+          "version": "11.7.10",
+          "build": "20G1427",
+          "date": "2023-08-11",
+          "latest": false,
+          "kind": "pkg",
+          "url": "https://efires.opkg.cn/dl/pkg/bigsur/11.7.10",
+          "origin": "https://swcdn.apple.com/content/downloads/14/38/042-45246-A_NLFOFLCJFZ/jk992zbv98sdzz3rgc7mrccjl3l22ruk1c/InstallAssistant.pkg",
+          "size": 12416490165,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "release": "monterey",
+      "name": "macOS Monterey",
+      "major": "12",
+      "accent": "#264653",
+      "versions": [
+        {
+          "id": "12.7.6",
+          "version": "12.7.6",
+          "build": "21H1320",
+          "date": "",
+          "latest": true,
+          "kind": "pkg",
+          "url": "https://efires.opkg.cn/dl/pkg/monterey/12.7.6",
+          "origin": "https://swcdn.apple.com/content/downloads/24/16/062-40406-A_LQ4WW26M04/j7bl9ygay5prezturwh72ai10fvseh2uhw/InstallAssistant.pkg",
+          "size": 12409187001,
+          "note": ""
+        },
+        {
+          "id": "12.7.6-21H1317",
+          "version": "12.7.6",
+          "build": "21H1317",
+          "date": "",
+          "latest": false,
+          "kind": "pkg",
+          "url": "https://efires.opkg.cn/dl/pkg/monterey/12.7.6-21H1317",
+          "origin": "https://swcdn.apple.com/content/downloads/20/06/062-34032-A_4NQKPP7NYJ/rdsbqare86atoqg2lubskvr5tab2b49fsf/InstallAssistant.pkg",
+          "size": 12408883586,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "release": "ventura",
+      "name": "macOS Ventura",
+      "major": "13",
+      "accent": "#e76f51",
+      "versions": [
+        {
+          "id": "13.7.8",
+          "version": "13.7.8",
+          "build": "22H730",
+          "date": "2025-08-20",
+          "latest": true,
+          "kind": "pkg",
+          "url": "https://efires.opkg.cn/dl/pkg/ventura/13.7.8",
+          "origin": "https://swcdn.apple.com/content/downloads/09/46/093-22004-A_QNZEDC334I/phigx2zvoggml6sh79my4y51fnvgy8hix4/InstallAssistant.pkg",
+          "size": 12205110942,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "release": "sonoma",
+      "name": "macOS Sonoma",
+      "major": "14",
+      "accent": "#9b2226",
+      "versions": [
+        {
+          "id": "14.8.9",
+          "version": "14.8.9",
+          "build": "23J631",
+          "date": "2026-08-06",
+          "latest": true,
+          "kind": "pkg",
+          "url": "https://efires.opkg.cn/dl/pkg/sonoma/14.8.9",
+          "origin": "https://swcdn.apple.com/content/downloads/13/30/140-88558-A_TN3FIE7J63/p61cqj3ktmcqilz3q64ls4ekp1os9c8qbp/InstallAssistant.pkg",
+          "size": 13654790295,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "release": "sequoia",
+      "name": "macOS Sequoia",
+      "major": "15",
+      "accent": "#0b525b",
+      "versions": [
+        {
+          "id": "15.8.3",
+          "version": "15.8.3",
+          "build": "24H241",
+          "date": "2026-11-09",
+          "latest": true,
+          "kind": "pkg",
+          "url": "https://efires.opkg.cn/dl/pkg/sequoia/15.8.3",
+          "origin": "https://swcdn.apple.com/content/downloads/35/30/142-54123-A_L1FDSOKH17/4v632s6ip8ranyhu7hc09akv6d5239x9tq/InstallAssistant.pkg",
+          "size": 15667278673,
+          "note": ""
+        },
+        {
+          "id": "15.8.2",
+          "version": "15.8.2",
+          "build": "24H232",
+          "date": "2026-10-16",
+          "latest": false,
+          "kind": "pkg",
+          "url": "https://efires.opkg.cn/dl/pkg/sequoia/15.8.2",
+          "origin": "https://swcdn.apple.com/content/downloads/31/10/142-50013-A_0GMSQ8FVZX/kpmee5466o6dmojjdqw34x6ckj6b332of6/InstallAssistant.pkg",
+          "size": 15664531445,
+          "note": ""
+        }
+      ]
+    },
+    {
+      "release": "tahoe",
+      "name": "macOS Tahoe",
+      "major": "26",
+      "accent": "#3a0ca3",
+      "versions": [
+        {
+          "id": "26.7.3",
+          "version": "26.7.3",
+          "build": "25G342",
+          "date": "2026-11-09",
+          "latest": true,
+          "kind": "pkg",
+          "url": "https://efires.opkg.cn/dl/pkg/tahoe/26.7.3",
+          "origin": "https://swcdn.apple.com/content/downloads/02/21/142-54128-A_OWMUBNYT6S/xlorkwl2msc8dgn34ayr8dk2jm8xka68z3/InstallAssistant.pkg",
+          "size": 18388869343,
+          "note": ""
+        },
+        {
+          "id": "26.7.2",
+          "version": "26.7.2",
+          "build": "25G332",
+          "date": "2026-10-26",
+          "latest": false,
+          "kind": "pkg",
+          "url": "https://efires.opkg.cn/dl/pkg/tahoe/26.7.2",
+          "origin": "https://swcdn.apple.com/content/downloads/38/31/142-50020-A_7SHECS0ACF/ncy3h2j7nwse4aoz0rjot59fp0z9s4yf3o/InstallAssistant.pkg",
+          "size": 18389893051,
+          "note": ""
+        }
+      ]
+    }
+  ]
+}

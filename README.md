@@ -3,20 +3,27 @@
 QuickEFI 的资源站：macOS 安装镜像索引、写盘指南与格式转换脚本。
 
 - 站点：VitePress，部署在 GitHub Pages，自定义域名 `https://efires.opkg.cn/`（`docs/public/CNAME`），`base` 为 `/`
-- 数据：`data/sources.json` 人工维护 → `scripts/gen-index.mjs` 探测大小 → `docs/public/data/releases.json`
-- 客户端：QuickEFI 应用内置同一份 JSON 作为兜底，并默认从 `https://efires.opkg.cn/data/releases.json` 热更新
+- 数据：`data/{pkg,rec,rdr,themes}.json` 人工维护 → `scripts/gen-index.mjs` 探测大小 → `docs/public/data/*.json`
+- 下载：索引同时给出资源站地址（`/dl/pkg/...`、`/dl/rdr/...`）与上游 `origin`，客户端先走资源站、失败回退上游
+- 客户端：QuickEFI 应用内置合并索引作为兜底，默认从 `https://efires.opkg.cn/data/` 热更新
 
 ## 目录
 
 ```
-data/sources.json          直链清单（唯二的数据源）
+data/pkg.json              离线安装包（PKG / 旧版 DMG）
+data/rec.json              在线恢复参数（board-id / MLB）
+data/rdr.json              恢复版 RAR 分卷
+data/themes.json           主题元数据（zip 位于 docs/public/themes/）
+data/hardware/             校对后的 efidata / iigpufb / 主板名称表
 data/sizes.json            直链大小缓存（自动生成）
 docs/                      VitePress 站点
   data/releases.json       构建时导入（自动生成，勿手改）
-  public/data/releases.json 供客户端下载（自动生成，勿手改）
+  public/data/*.json       供客户端下载（自动生成，勿手改）
   guide/                   在线版 / 离线版 / 恢复版 / 转换
 scripts/
-  gen-index.mjs            生成索引并探测 Content-Length
+  gen-index.mjs            生成拆分索引、合并视图并探测 Content-Length
+  normalize-hardware.mjs   核显型号校对、主板名规范为「芯片组-型号」
+  repack-themes.py         主题 zip 规范化为 Resources/Image/<Vendor>/<Theme>
   pkg2dmg.sh               macOS: PKG → DMG
   dmg2iso.sh               DMG → ISO / CDR
 ```
@@ -32,14 +39,15 @@ npm run build
 
 只改文档不需要 `npm run data`，直接 `npm run dev` 即可。
 
-## 维护直链
+## 维护索引
 
-1. 编辑 `data/sources.json`：
-   - `online`：macrecovery 的 board-id / MLB
-   - `versions[].offline`：Apple `InstallAssistant.pkg` 或旧版 dmg 直链
-   - `versions[].recovery`：共享站目录名与 RAR 分卷文件名
+1. 编辑对应文件：
+   - `data/pkg.json`：`catalog[].versions[]`，`origin` 为 Apple 直链
+   - `data/rec.json`：`entries[]` 的 `boardId` / `mlb` / `osType`
+   - `data/rdr.json`：`catalog[].versions[].parts[]`，`origin` 为共享站直链
+   - `data/themes.json`：主题元数据与 sha256
 2. `npm run data:refresh`（忽略缓存重新探测）或 `npm run data`（复用缓存）
-3. 提交 `data/*` 与 `docs/**/releases.json`
+3. 提交 `data/*` 与 `docs/public/data/*.json`
 
 Apple 的 `swcdn.apple.com` 直链会随新版本发布下架旧包，返回 403 的条目应直接删除或替换成同一 build 的其他链接。
 

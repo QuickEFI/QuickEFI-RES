@@ -1,0 +1,64 @@
+{
+  "schema": 1,
+  "updated": "2026-12-03T17:16:01.509Z",
+  "themes": [
+    {
+      "id": "simplehac-asusrog",
+      "name": "玩家国度 AsusROG",
+      "author": "SimpleHac",
+      "version": "1.0.0",
+      "variant": "SimpleHac\\AsusROG",
+      "description": "ROG 红黑电竞风格启动界面。",
+      "preview": "",
+      "download": "https://efires.opkg.cn/themes/simplehac-asusrog.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/simplehac-asusrog.zip"
+      ],
+      "sha256": "d1ef9e7251a7e118890941c4c76be23260c01221a511656c7aae7a2eb5bb071d",
+      "size": 259464,
+      "tags": [
+        "电竞",
+        "红色"
+      ]
+    },
+    {
+      "id": "modernview-meadowappleset",
+      "name": "ModernView · MeadowAppleSet",
+      "author": "ModernView",
+      "version": "1.0.0",
+      "variant": "ModernView\\MeadowAppleSet",
+      "description": "清新草地风格启动界面，含 macOS、Linux 与 Windows 图标集。",
+      "preview": "",
+      "download": "https://efires.opkg.cn/themes/modernview-meadowappleset.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/modernview-meadowappleset.zip"
+      ],
+      "sha256": "acc8ddf1a0294fa0d8d84cc201939fa15b38de7680162b278283a9bd7004eb22",
+      "size": 7138224,
+      "tags": [
+        "清新",
+        "浅色",
+        "图标集"
+      ]
+    },
+    {
+      "id": "simplehac-skadi",
+      "name": "斯卡蒂的夜空",
+      "author": "SimpleHac",
+      "version": "1.0.0",
+      "variant": "SimpleHac\\Skadi",
+      "description": "深色夜空主题，适合暗色显示器与夜间使用。",
+      "preview": "",
+      "download": "https://efires.opkg.cn/themes/simplehac-skadi.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/simplehac-skadi.zip"
+      ],
+      "sha256": "60766541bb17defccb79c24441d14d7adcdbb9f57ca156cc5da448a52ec4d1dd",
+      "size": 3619504,
+      "tags": [
+        "深色",
+        "夜空"
+      ]
+    }
+  ]
+}

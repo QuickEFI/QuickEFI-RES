@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2026-12-03T17:06:41.936Z",
+  "gpu": {
+    "total": 362,
+    "fixedModels": 1
+  },
+  "motherboards": {
+    "rows": 525,
+    "uniqueModels": 448,
+    "uniqueDisplayNames": 411,
+    "mergedDuplicates": 114,
+    "withoutChipset": 119,
+    "desktopNormalized": 406
+  }
+}

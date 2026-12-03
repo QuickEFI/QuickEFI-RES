@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "updated": "2026-12-03T16:59:42.125Z",
+  "entries": [
+    {
+      "release": "lion",
+      "name": "Mac OS X Lion",
+      "major": "10.7",
+      "accent": "#b08968",
+      "legacyRecovery": false,
+      "boardId": "Mac-2E6FAB96566FE58C",
+      "mlb": "00000000000F25Y00",
+      "osType": "default"
+    },
+    {
+      "release": "mountainlion",
+      "name": "OS X Mountain Lion",
+      "major": "10.8",
+      "accent": "#6b705c",
+      "legacyRecovery": false,
+      "boardId": "Mac-7DF2A3B5E5D671ED",
+      "mlb": "00000000000F65100",
+      "osType": "default"
+    },
+    {
+      "release": "mavericks",
+      "name": "OS X Mavericks",
+      "major": "10.9",
+      "accent": "#457b9d",
+      "legacyRecovery": false,
+      "boardId": "Mac-F60DEB81FF30ACF6",
+      "mlb": "00000000000FNN100",
+      "osType": "default",
+      "versions": [
+        {
+          "id": "10.9.5",
+          "version": "10.9.5",
+          "build": "13F34",
+          "date": "",
+          "latest": true,
+          "note": "Apple 已下架，仅 App Store 历史渠道可获取"
+        }
+      ]
+    },
+    {
+      "release": "yosemite",
+      "name": "OS X Yosemite",
+      "major": "10.10",
+      "accent": "#2a9d8f",
+      "legacyRecovery": false,
+      "boardId": "Mac-E43C1C25D4880AD6",
+      "mlb": "00000000000GDVW00",
+      "osType": "default"
+    },
+    {
+      "release": "elcapitan",
+      "name": "OS X El Capitan",
+      "major": "10.11",
+      "accent": "#5f7a8a",
+      "legacyRecovery": false,
+      "boardId": "Mac-FFE5EF870D7BA81A",
+      "mlb": "00000000000GQRX00",
+      "osType": "default"
+    },
+    {
+      "release": "sierra",
+      "name": "macOS Sierra",
+      "major": "10.12",
+      "accent": "#4a7c9b",
+      "legacyRecovery": false,
+      "boardId": "Mac-77F17D7DA9285301",
+      "mlb": "00000000000J0DX00",
+      "osType": "default"
+    },
+    {
+      "release": "highsierra",
+      "name": "macOS High Sierra",
+      "major": "10.13",
+      "accent": "#6a8caf",
+      "legacyRecovery": false,
+      "boardId": "Mac-7BA5B2D9E42DDD94",
+      "mlb": "00000000000J80300",
+      "osType": "default"
+    },
+    {
+      "release": "mojave",
+      "name": "macOS Mojave",
+      "major": "10.14",
+      "accent": "#3d405b",
+      "legacyRecovery": false,
+      "boardId": "Mac-7BA5B2DFE22DDD8C",
+      "mlb": "00000000000KXPG00",
+      "osType": "default"
+    },
+    {
+      "release": "catalina",
+      "name": "macOS Catalina",
+      "major": "10.15",
+      "accent": "#2d6a4f",
+      "legacyRecovery": false,
+      "boardId": "Mac-CFF7D910A743CAAF",
+      "mlb": "00000000000PHCD00",
+      "osType": "default"
+    },
+    {
+      "release": "bigsur",
+      "name": "macOS Big Sur",
+      "major": "11",
+      "accent": "#1d3557",
+      "legacyRecovery": false,
+      "boardId": "Mac-2BD1B31983FE1663",
+      "mlb": "00000000000000000",
+      "osType": "default"
+    },
+    {
+      "release": "monterey",
+      "name": "macOS Monterey",
+      "major": "12",
+      "accent": "#264653",
+      "legacyRecovery": false,
+      "boardId": "Mac-E43C1C25D4880AD6",
+      "mlb": "00000000000000000",
+      "osType": "default"
+    },
+    {
+      "release": "ventura",
+      "name": "macOS Ventura",
+      "major": "13",
+      "accent": "#e76f51",
+      "legacyRecovery": false,
+      "boardId": "Mac-B4831CEBD52A0C4C",
+      "mlb": "00000000000000000",
+      "osType": "default"
+    },
+    {
+      "release": "sonoma",
+      "name": "macOS Sonoma",
+      "major": "14",
+      "accent": "#9b2226",
+      "legacyRecovery": true,
+      "boardId": "Mac-827FAC58A8FDFA22",
+      "mlb": "00000000000000000",
+      "osType": "default"
+    },
+    {
+      "release": "sequoia",
+      "name": "macOS Sequoia",
+      "major": "15",
+      "accent": "#0b525b",
+      "legacyRecovery": true,
+      "boardId": "Mac-7BA5B2D9E42DDD94",
+      "mlb": "00000000000000000",
+      "osType": "default"
+    },
+    {
+      "release": "tahoe",
+      "name": "macOS Tahoe",
+      "major": "26",
+      "accent": "#3a0ca3",
+      "legacyRecovery": true,
+      "boardId": "Mac-CFF7D910A743CAAF",
+      "mlb": "00000000000000000",
+      "osType": "latest"
+    }
+  ]
+}
