@@ -15,6 +15,7 @@ export default defineConfig({
       { text: "资源下载", link: "/downloads" },
       { text: "写盘指南", link: "/guide/" },
       { text: "格式转换", link: "/guide/convert" },
+      { text: "文档", link: "https://efibox.opkg.cn/" },
       { text: "QuickEFI", link: "https://github.com/QuickEFI/QuickEFI" },
     ],
     sidebar: {
