@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "updated": "2026-12-04T00:00:00Z",
+  "tools": [
+    {
+      "name": "OpenCore Legacy Patcher 3.0.0-rc.5",
+      "version": "3.0.0-rc.5",
+      "notes": "OpenCore-Patcher.pkg · 2026-10-28",
+      "download": "https://github.com/dortania/OpenCore-Legacy-Patcher/releases/download/3.0.0-rc.5/OpenCore-Patcher.pkg",
+      "size": 967034737
+    },
+    {
+      "name": "OpenCore Legacy Patcher 3.0.0-rc.3",
+      "version": "3.0.0-rc.3",
+      "notes": "OpenCore-Patcher.pkg · 2026-10-08",
+      "download": "https://github.com/dortania/OpenCore-Legacy-Patcher/releases/download/3.0.0-rc.3/OpenCore-Patcher.pkg",
+      "size": 888178973
+    },
+    {
+      "name": "OpenCore Legacy Patcher 3.0.0-rc.2",
+      "version": "3.0.0-rc.2",
+      "notes": "OpenCore-Patcher.pkg · 2026-10-04",
+      "download": "https://github.com/dortania/OpenCore-Legacy-Patcher/releases/download/3.0.0-rc.2/OpenCore-Patcher.pkg",
+      "size": 883373638
+    },
+    {
+      "name": "OpenCore Legacy Patcher 2.5.1",
+      "version": "2.5.1",
+      "notes": "OpenCore-Patcher.pkg · 2026-09-19",
+      "download": "https://github.com/dortania/OpenCore-Legacy-Patcher/releases/download/2.5.1/OpenCore-Patcher.pkg",
+      "size": 738123145
+    },
+    {
+      "name": "OpenCore Legacy Patcher 2.4.1",
+      "version": "2.4.1",
+      "notes": "OpenCore-Patcher.pkg · 2025-09-01",
+      "download": "https://github.com/dortania/OpenCore-Legacy-Patcher/releases/download/2.4.1/OpenCore-Patcher.pkg",
+      "size": 735976622
+    }
+  ]
+}
