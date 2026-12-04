@@ -1,0 +1,27 @@
+/* 阿拉伯语等 RTL 语言：正文跟随书写方向，代码与命令保持 LTR。 */
+[dir='rtl'] .vp-doc {
+  text-align: right;
+}
+
+[dir='rtl'] .vp-doc ul,
+[dir='rtl'] .vp-doc ol {
+  padding-left: 0;
+  padding-right: 1.25rem;
+}
+
+[dir='rtl'] .vp-doc blockquote {
+  border-left: 0;
+  border-right: 4px solid var(--vp-c-divider);
+  padding-left: 0;
+  padding-right: 16px;
+}
+
+[dir='rtl'] .vp-doc pre,
+[dir='rtl'] .vp-doc code {
+  direction: ltr;
+  text-align: left;
+}
+
+[dir='rtl'] .vp-doc table {
+  direction: rtl;
+}
