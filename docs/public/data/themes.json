@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-03T17:16:01.509Z",
+  "updated": "2026-12-18T14:28:50.315Z",
   "themes": [
     {
       "id": "simplehac-asusrog",
@@ -9,7 +9,7 @@
       "version": "1.0.0",
       "variant": "SimpleHac\\AsusROG",
       "description": "ROG 红黑电竞风格启动界面。",
-      "preview": "",
+      "preview": "https://efires.opkg.cn/themes/simplehac-asusrog-preview.jpg",
       "download": "https://efires.opkg.cn/themes/simplehac-asusrog.zip",
       "mirrors": [
         "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/simplehac-asusrog.zip"
@@ -28,7 +28,7 @@
       "version": "1.0.0",
       "variant": "ModernView\\MeadowAppleSet",
       "description": "清新草地风格启动界面，含 macOS、Linux 与 Windows 图标集。",
-      "preview": "",
+      "preview": "https://efires.opkg.cn/themes/modernview-meadowappleset-preview.jpg",
       "download": "https://efires.opkg.cn/themes/modernview-meadowappleset.zip",
       "mirrors": [
         "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/modernview-meadowappleset.zip"
@@ -48,7 +48,7 @@
       "version": "1.0.0",
       "variant": "SimpleHac\\Skadi",
       "description": "深色夜空主题，适合暗色显示器与夜间使用。",
-      "preview": "",
+      "preview": "https://efires.opkg.cn/themes/simplehac-skadi-preview.jpg",
       "download": "https://efires.opkg.cn/themes/simplehac-skadi.zip",
       "mirrors": [
         "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/simplehac-skadi.zip"
@@ -58,6 +58,246 @@
       "tags": [
         "深色",
         "夜空"
+      ]
+    },
+    {
+      "id": "blackosx-bsxdarkred",
+      "name": "BsxDarkRed 暗红流光",
+      "author": "blackosx",
+      "version": "1.0.0",
+      "variant": "Blackosx\\BsxDarkRed",
+      "description": "暗红渐变背景搭配红色发光图标，适合暗色主题。",
+      "preview": "https://efires.opkg.cn/themes/blackosx-bsxdarkred-preview.jpg",
+      "download": "https://efires.opkg.cn/themes/blackosx-bsxdarkred.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/blackosx-bsxdarkred.zip"
+      ],
+      "sha256": "239e01fb0b1b8842cb7566276ca2b29583e27e0e0fbddc65291e71f6f04629a6",
+      "size": 1150359,
+      "tags": [
+        "暗色",
+        "红色",
+        "光效"
+      ]
+    },
+    {
+      "id": "blackosx-bsxdebossblueplain",
+      "name": "BsxDebossBluePlain 纯蓝压印",
+      "author": "blackosx",
+      "version": "1.0.0",
+      "variant": "Blackosx\\BsxDebossBluePlain",
+      "description": "纯蓝背景与压印质感蓝色图标，简洁清爽。",
+      "preview": "https://efires.opkg.cn/themes/blackosx-bsxdebossblueplain-preview.jpg",
+      "download": "https://efires.opkg.cn/themes/blackosx-bsxdebossblueplain.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/blackosx-bsxdebossblueplain.zip"
+      ],
+      "sha256": "74d804a79866e26c285194c976e008d5f59bd77004b22e692e1444109aa28ee2",
+      "size": 983014,
+      "tags": [
+        "蓝色",
+        "简约",
+        "压印"
+      ]
+    },
+    {
+      "id": "blackosx-bsxdarkuplight",
+      "name": "BsxDarkUpLight 暗夜光柱",
+      "author": "blackosx",
+      "version": "1.0.0",
+      "variant": "Blackosx\\BsxDarkUpLight",
+      "description": "黑底白色向上光柱，图标隐约泛光。",
+      "preview": "https://efires.opkg.cn/themes/blackosx-bsxdarkuplight-preview.jpg",
+      "download": "https://efires.opkg.cn/themes/blackosx-bsxdarkuplight.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/blackosx-bsxdarkuplight.zip"
+      ],
+      "sha256": "08c74101797424df1f0f2aa5189a36ca8b5221fcdb076ef870be9727d83127f8",
+      "size": 1915762,
+      "tags": [
+        "暗色",
+        "黑白",
+        "光效"
+      ]
+    },
+    {
+      "id": "blackosx-bsxosicons3d",
+      "name": "BsxOsIcons3D 立体图标",
+      "author": "blackosx",
+      "version": "1.0.0",
+      "variant": "Blackosx\\BsxOsIcons3D",
+      "description": "深灰拉丝背景配 3D 立体系统图标（Windows / macOS / Linux 等）。",
+      "preview": "https://efires.opkg.cn/themes/blackosx-bsxosicons3d-preview.jpg",
+      "download": "https://efires.opkg.cn/themes/blackosx-bsxosicons3d.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/blackosx-bsxosicons3d.zip"
+      ],
+      "sha256": "a75348c0b08fa0d5308a75e17948f4e3520be2323cd82ad1cedf8ddf25542f77",
+      "size": 2562750,
+      "tags": [
+        "深色",
+        "3D",
+        "图标集"
+      ]
+    },
+    {
+      "id": "blackosx-bsxdarkfenceblue1",
+      "name": "BsxDarkFenceBlue1 黑网青蓝",
+      "author": "blackosx",
+      "version": "1.0.0",
+      "variant": "Blackosx\\BsxDarkFenceBlue1",
+      "description": "黑色菱形网格背景配青蓝色霓虹图标与光标。",
+      "preview": "https://efires.opkg.cn/themes/blackosx-bsxdarkfenceblue1-preview.jpg",
+      "download": "https://efires.opkg.cn/themes/blackosx-bsxdarkfenceblue1.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/blackosx-bsxdarkfenceblue1.zip"
+      ],
+      "sha256": "1dbf73e2f4189e3a33478b38581b3382dc098ba016776498fcd5eb5b946be7e7",
+      "size": 3240400,
+      "tags": [
+        "暗色",
+        "青色",
+        "网格"
+      ]
+    },
+    {
+      "id": "blackosx-bsximacblue",
+      "name": "BsxImacBlue 曲面蔚蓝",
+      "author": "blackosx",
+      "version": "1.0.0",
+      "variant": "Blackosx\\BsxImacBlue",
+      "description": "蓝色抽象曲面波纹背景，iMac 风格图标集。",
+      "preview": "https://efires.opkg.cn/themes/blackosx-bsximacblue-preview.jpg",
+      "download": "https://efires.opkg.cn/themes/blackosx-bsximacblue.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/blackosx-bsximacblue.zip"
+      ],
+      "sha256": "19b0123b926fc91825ad2430d5c525e3f897e74599bc7de54d9b7e293cdc0ea8",
+      "size": 6231314,
+      "tags": [
+        "蓝色",
+        "iMac",
+        "曲线"
+      ]
+    },
+    {
+      "id": "blackosx-bsximacsilver",
+      "name": "BsxImacSilver 曲面银灰",
+      "author": "blackosx",
+      "version": "1.0.0",
+      "variant": "Blackosx\\BsxImacSilver",
+      "description": "银灰色抽象曲面波纹背景，iMac 风格图标集。",
+      "preview": "https://efires.opkg.cn/themes/blackosx-bsximacsilver-preview.jpg",
+      "download": "https://efires.opkg.cn/themes/blackosx-bsximacsilver.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/blackosx-bsximacsilver.zip"
+      ],
+      "sha256": "dcf0da25cbdf845e16eea8afa95ff5e2e903f78efdc6dd1b73476a609eb07a69",
+      "size": 7050203,
+      "tags": [
+        "银灰",
+        "iMac",
+        "曲线"
+      ]
+    },
+    {
+      "id": "blackosx-bsxtexturedsquare",
+      "name": "BsxTexturedSquare 暗纹方标",
+      "author": "blackosx",
+      "version": "1.0.0",
+      "variant": "Blackosx\\BsxTexturedSquare",
+      "description": "暗紫纹理背景搭配方形系统图标，低调耐看。",
+      "preview": "https://efires.opkg.cn/themes/blackosx-bsxtexturedsquare-preview.jpg",
+      "download": "https://efires.opkg.cn/themes/blackosx-bsxtexturedsquare.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/blackosx-bsxtexturedsquare.zip"
+      ],
+      "sha256": "c97fdae1e052b9131af3353464fcd556920fb86a4ac08966a6140470a4b704ad",
+      "size": 8094887,
+      "tags": [
+        "暗色",
+        "紫色",
+        "方形图标"
+      ]
+    },
+    {
+      "id": "blackosx-bsxset4revisted",
+      "name": "BsxSet4Revisted 灰调立体",
+      "author": "blackosx",
+      "version": "1.0.0",
+      "variant": "Blackosx\\BsxSet4Revisted",
+      "description": "浅灰渐变背景与立体感系统图标，明亮柔和。",
+      "preview": "https://efires.opkg.cn/themes/blackosx-bsxset4revisted-preview.jpg",
+      "download": "https://efires.opkg.cn/themes/blackosx-bsxset4revisted.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/blackosx-bsxset4revisted.zip"
+      ],
+      "sha256": "235f401c473f50d05a08c8228a44c3cc3801eb2fce61a5be93cc0909600a99f3",
+      "size": 8620421,
+      "tags": [
+        "浅色",
+        "灰色",
+        "立体"
+      ]
+    },
+    {
+      "id": "etho-nordic",
+      "name": "Nordic 北欧极简",
+      "author": "Etho",
+      "version": "1.0.0",
+      "variant": "Etho\\Nordic",
+      "description": "Nord 配色深蓝灰背景，圆角方形图标，极简清爽。",
+      "preview": "https://efires.opkg.cn/themes/etho-nordic-preview.jpg",
+      "download": "https://efires.opkg.cn/themes/etho-nordic.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/etho-nordic.zip"
+      ],
+      "sha256": "eb312760136d39b869a87d0211441a98ede8bebc21d849a0e77d1a865c5968bc",
+      "size": 54857,
+      "tags": [
+        "Nord",
+        "深色",
+        "极简"
+      ]
+    },
+    {
+      "id": "velickovicdj-entertwilight",
+      "name": "EnterTwilight 暮光极简",
+      "author": "velickovicdj",
+      "version": "1.0.0",
+      "variant": "velickovicdj\\EnterTwilight",
+      "description": "纯黑背景与白色线框图标，极简耐看。",
+      "preview": "https://efires.opkg.cn/themes/velickovicdj-entertwilight-preview.jpg",
+      "download": "https://efires.opkg.cn/themes/velickovicdj-entertwilight.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/velickovicdj-entertwilight.zip"
+      ],
+      "sha256": "37c2ff9e9965d631eee1ff548a2f72960442b4bff91a96f90be7b56afaccfa60",
+      "size": 49662,
+      "tags": [
+        "黑色",
+        "极简",
+        "线框"
+      ]
+    },
+    {
+      "id": "daniele-bigsurflat",
+      "name": "BigSurFlat 扁平大苏尔",
+      "author": "daniele",
+      "version": "1.0.0",
+      "variant": "daniele\\BigSurFlat",
+      "description": "扁平化 Big Sur 风格背景与彩色系统图标。",
+      "preview": "https://efires.opkg.cn/themes/daniele-bigsurflat-preview.jpg",
+      "download": "https://efires.opkg.cn/themes/daniele-bigsurflat.zip",
+      "mirrors": [
+        "https://raw.githubusercontent.com/QuickEFI/QuickEFI-RES/main/docs/public/themes/daniele-bigsurflat.zip"
+      ],
+      "sha256": "3fe72f829de6a9ec99d95e331fe72c4c392fa1545cc2eba77f41d298baf85d10",
+      "size": 3041115,
+      "tags": [
+        "Big Sur",
+        "扁平",
+        "彩色"
       ]
     }
   ]

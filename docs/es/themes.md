@@ -14,6 +14,7 @@ Los temas listos para usar ya están organizados con la estructura `Resources/Im
 
 <div class="theme-grid">
   <article v-for="theme in themes.themes" :key="theme.id" class="theme-card">
+    <img v-if="theme.preview" :src="theme.preview" :alt="theme.name" class="theme-preview" loading="lazy" />
     <div class="theme-head">
       <span class="theme-badge">{{ theme.author }}</span>
       <span class="muted">{{ fmt(theme.size) }}</span>
@@ -43,6 +44,15 @@ QuickEFI verifica el `sha256` y luego extrae el tema en el directorio de temas; 
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: 16px;
   margin: 20px 0;
+}
+.theme-preview {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background: var(--vp-c-bg);
 }
 .theme-card {
   border: 1px solid var(--vp-c-divider);

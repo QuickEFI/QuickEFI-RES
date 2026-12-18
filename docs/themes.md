@@ -14,6 +14,7 @@ const fmt = (bytes) => `${(bytes / 1024 / 1024).toFixed(1)} MB`
 
 <div class="theme-grid">
   <article v-for="theme in themes.themes" :key="theme.id" class="theme-card">
+    <img v-if="theme.preview" :src="theme.preview" :alt="theme.name" class="theme-preview" loading="lazy" />
     <div class="theme-head">
       <span class="theme-badge">{{ theme.author }}</span>
       <span class="muted">{{ fmt(theme.size) }}</span>
@@ -49,6 +50,15 @@ QuickEFI 会校验 `sha256` 后解压到主题目录；手动安装时把压缩�
   border-radius: 12px;
   padding: 16px;
   background: var(--vp-c-bg-soft);
+}
+.theme-preview {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  background: var(--vp-c-bg);
 }
 .theme-head {
   display: flex;
